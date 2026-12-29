@@ -45,6 +45,7 @@ Excel / Word / ソースコードを横断検索する Windows デスクトッ�
 22. [Issue #8 のクローズと Issue #9 の確認](./02-log/2026-12-29/012-review-issue-8-close-and-9.md)
 23. [要件定義のセルフレビューループ](./02-log/2026-12-29/013-requirements-self-review.md)
 24. [Issue #10 の採用と工程 0 の承認](./02-log/2026-12-29/014-issue-10-and-process-0-approval.md)
+25. [要件定義の承認と基本設計の開始](./02-log/2026-12-29/015-approve-requirements-start-basic-design.md)
 
 ## ディレクトリ
 
@@ -55,7 +56,7 @@ Excel / Word / ソースコードを横断検索する Windows デスクトッ�
 | `02-log/` | AI とのやり取り、プロンプト原文 |
 | `03-decisions/` | 決定ログ |
 | `04-requirements/` | 要件定義。原文は `00-source/`。レビュー記録は `99-reviews/` |
-| `05-basic-design/` | 基本設計。承認後に作成する |
+| `05-basic-design/` | 基本設計。草案あり。未承認 |
 | `06-detailed-design/` | 詳細設計。承認後に作成する |
 | `07-implementation/` | 実装メモ。承認後に作成する |
 | `08-test/` | テスト。承認後に作成する |
