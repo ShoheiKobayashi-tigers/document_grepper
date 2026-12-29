@@ -17,3 +17,4 @@
 | 007 | 2026-12-29 | 工程内自立、GitHub 配布、開発者作業の Issue 化 | [007-autonomy-commit-github-issues.md](./2026-12-29/007-autonomy-commit-github-issues.md) |
 | 008 | 2026-12-29 | Issue 回答の確認 | [008-review-updated-issues.md](./2026-12-29/008-review-updated-issues.md) |
 | 009 | 2026-12-29 | Issue 再確認 | [009-review-updated-issues-again.md](./2026-12-29/009-review-updated-issues-again.md) |
+| 010 | 2026-12-29 | Issue #8 の再確認 | [010-review-issue-8-disk.md](./2026-12-29/010-review-issue-8-disk.md) |
