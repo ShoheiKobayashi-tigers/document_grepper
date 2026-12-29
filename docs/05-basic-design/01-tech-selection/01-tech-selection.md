@@ -3,15 +3,15 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | BD-T-001 |
-| 版 | 0.2 |
+| 版 | 0.3 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
 | 更新日 | 2026-12-29 |
-| 前版 | 版 0.1。Issue #12 の索引採用と Issue #13 の配布採用を反映した |
+| 前版 | 版 0.2。Issue #11 の PySide6 採用を反映した |
 | 工程 | 2 基本設計 |
 | 入力 | `docs/04-requirements/01-requirements.md` |
 
-本資料は、基本設計で使う技術を残す。GUI ライブラリは Issue #11 で詳細比較を求められたため、まだ採用しない。
+本資料は、基本設計で使う技術を残す。GUI、索引、配布は開発者が採用した。
 
 ## 1. 制約
 
@@ -26,12 +26,12 @@
 
 | 領域 | 内容 | 状態 |
 | --- | --- | --- |
-| GUI | 未確定。詳細比較は `docs/05-basic-design/01-tech-selection/03-gui-library-comparison.md` | Issue #11。開発者判断待ち |
-| 索引 | SQLite。抽出済み検索単位の本文を保持し、通常検索は部分文字列一致で判定する | Issue #12。提案を採用 |
+| GUI | PySide6 | Issue #11。採用。Issue #11 は CLOSED |
+| 索引 | SQLite。抽出済み検索単位の本文を保持し、通常検索は部分文字列一致で判定する | Issue #12。採用。Issue #12 は CLOSED |
 | Excel 解析 | `.xlsx` / `.xlsm` は openpyxl。`.xls` は xlrd。Excel は起動しない | 提案 |
 | Word 解析 | `.docx` は python-docx。`.doc` は Word を起動しない抽出器 | 提案。`.doc` の具体ライブラリは詳細設計で確定候補を絞る |
 | テキスト解析 | UTF-8、UTF-8 BOM、CP932 を判定して行単位で読む | 提案 |
-| 配布 | PyInstaller のフォルダ形式を ZIP にし、GitHub Releases に置く。利用者は展開して実行する | Issue #13。採用 |
+| 配布 | PyInstaller のフォルダ形式を ZIP にし、GitHub Releases に置く。利用者は展開して実行する | Issue #13。採用。Issue #13 は CLOSED |
 
 ## 3. 索引
 
@@ -44,6 +44,8 @@
 ## 4. 配布
 
 利用者は Python を別途導入しない。管理者権限不要のユーザー単位を基本とする。配布物は GitHub Releases の ZIP とする。利用者は展開して実行する。インストーラは初期リリースの必須にしない。
+
+PySide6 は LGPL である。ZIP 内に Qt の DLL を置き、利用者が差し替えられる形にする。詳細は詳細設計と配布工程で守る。
 
 ## 5. 関連
 
