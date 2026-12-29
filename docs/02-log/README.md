@@ -31,3 +31,4 @@
 | 002 | 2026-12-30 | 詳細設計の開始 | [002-start-detailed-design.md](./2026-12-30/002-start-detailed-design.md) |
 | 003 | 2026-12-30 | Issue #15 の見た目判断確認 | [003-review-issue-15-visual.md](./2026-12-30/003-review-issue-15-visual.md) |
 | 004 | 2026-12-30 | 詳細設計のプルリクエスト作成 | [004-create-detailed-design-pr.md](./2026-12-30/004-create-detailed-design-pr.md) |
+| 005 | 2026-12-30 | 詳細設計の承認記録 | [005-record-detailed-design-approval.md](./2026-12-30/005-record-detailed-design-approval.md) |
