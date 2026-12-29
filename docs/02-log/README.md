@@ -28,3 +28,4 @@
 | 018 | 2026-12-29 | 基本設計のセルフレビューとプルリクエスト | [018-basic-design-self-review-and-pr.md](./2026-12-29/018-basic-design-self-review-and-pr.md) |
 | 019 | 2026-12-29 | プルリクエスト #14 のコメント確認 | [019-review-pr-14-comments.md](./2026-12-29/019-review-pr-14-comments.md) |
 | 001 | 2026-12-30 | 基本設計の承認記録 | [001-record-basic-design-approval.md](./2026-12-30/001-record-basic-design-approval.md) |
+| 002 | 2026-12-30 | 詳細設計の開始 | [002-start-detailed-design.md](./2026-12-30/002-start-detailed-design.md) |
