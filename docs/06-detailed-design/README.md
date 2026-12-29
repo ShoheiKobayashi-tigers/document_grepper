@@ -14,9 +14,9 @@
 
 | 文書 | パス | 状態 |
 | --- | --- | --- |
-| 詳細設計書 | [00-detailed-design.md](./00-detailed-design.md) | 草案 0.1 |
+| 詳細設計書 | [00-detailed-design.md](./00-detailed-design.md) | 草案 0.2 |
 | モジュール分割 | [01-module/01-module-design.md](./01-module/01-module-design.md) | 草案 0.1 |
-| 画面処理詳細 | [02-screen/01-screen-processing.md](./02-screen/01-screen-processing.md) | 草案 0.1 |
+| 画面処理詳細 | [02-screen/01-screen-processing.md](./02-screen/01-screen-processing.md) | 草案 0.2 |
 | 解析処理詳細 | [03-parse/01-parse-design.md](./03-parse/01-parse-design.md) | 草案 0.1 |
 | 索引処理詳細 | [04-index/01-index-design.md](./04-index/01-index-design.md) | 草案 0.1 |
 | 検索処理詳細 | [05-search/01-search-design.md](./05-search/01-search-design.md) | 草案 0.1 |
@@ -28,5 +28,5 @@
 | 非機能の測り方 | [11-nfr/01-nfr-measurement.md](./11-nfr/01-nfr-measurement.md) | 草案 0.1 |
 | 要件トレーサ | [12-traceability.md](./12-traceability.md) | 草案 0.1 |
 | テスト観点対応表 | [13-test-viewpoints.md](./13-test-viewpoints.md) | 草案 0.1 |
-| 未決一覧 | [14-open-items.md](./14-open-items.md) | 草案 0.1 |
-| セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目と 2回目 |
+| 未決一覧 | [14-open-items.md](./14-open-items.md) | 草案 0.2 |
+| セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目から 3回目 |
