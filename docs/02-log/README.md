@@ -21,3 +21,4 @@
 | 011 | 2026-12-29 | Issue #8 のメモリ確認 | [011-review-issue-8-ram.md](./2026-12-29/011-review-issue-8-ram.md) |
 | 012 | 2026-12-29 | Issue #8 のクローズと Issue #9 の確認 | [012-review-issue-8-close-and-9.md](./2026-12-29/012-review-issue-8-close-and-9.md) |
 | 013 | 2026-12-29 | 要件定義のセルフレビューループ | [013-requirements-self-review.md](./2026-12-29/013-requirements-self-review.md) |
+| 014 | 2026-12-29 | Issue #10 の採用と工程 0 の承認 | [014-issue-10-and-process-0-approval.md](./2026-12-29/014-issue-10-and-process-0-approval.md) |

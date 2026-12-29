@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 工程 | 1 要件定義 |
-| 状態 | 再編草案あり。セルフレビュー実施。未承認 |
+| 状態 | 工程 0 承認後の草案。Issue #10 を反映。未承認 |
 | 更新日 | 2026-12-29 |
 | リリース | 2027/1/3 |
 
@@ -16,10 +16,10 @@
 | 文書 | パス | 状態 |
 | --- | --- | --- |
 | 受け渡し要件（原文） | [00-source/01-handoff-requirements.md](./00-source/01-handoff-requirements.md) | 保存済み。第3章以降。第1章・第2章なし |
-| 要件定義書 | [01-requirements.md](./01-requirements.md) | 草案 0.9 |
-| 再編記録 | [02-reorganization-note.md](./02-reorganization-note.md) | 草案 0.7 |
-| 要件 ID 対応表 | [03-requirement-id-map.md](./03-requirement-id-map.md) | 草案 0.4 |
-| 未決一覧 | [04-open-items.md](./04-open-items.md) | 草案 0.9 |
-| トレーサビリティ | [05-traceability.md](./05-traceability.md) | 草案 0.7 |
-| ユースケース | [06-use-cases.md](./06-use-cases.md) | 草案 0.2 |
-| セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目と 2回目 |
+| 要件定義書 | [01-requirements.md](./01-requirements.md) | 草案 0.10 |
+| 再編記録 | [02-reorganization-note.md](./02-reorganization-note.md) | 草案 0.8 |
+| 要件 ID 対応表 | [03-requirement-id-map.md](./03-requirement-id-map.md) | 草案 0.5 |
+| 未決一覧 | [04-open-items.md](./04-open-items.md) | 草案 0.10 |
+| トレーサビリティ | [05-traceability.md](./05-traceability.md) | 草案 0.8 |
+| ユースケース | [06-use-cases.md](./06-use-cases.md) | 草案 0.3 |
+| セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目から 3回目 |
