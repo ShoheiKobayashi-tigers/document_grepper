@@ -8,7 +8,7 @@
 | 作業ブランチ | `process/02-basic-design` |
 | 入力 | 承認済み要件定義 |
 
-本ディレクトリは、基本設計の文書を置く。レビュー記録は `99-reviews/` に置く。GUI ライブラリ、索引方式、配布物の具体形式は、開発者判断が終わるまで提案とする。
+本ディレクトリは、基本設計の文書を置く。レビュー記録は `99-reviews/` に置く。索引方式と配布物の具体形式は採用済みである。GUI ライブラリは Issue #11 の判断待ちである。
 
 ## 文書
 
@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | 技術選定書 | [01-tech-selection/01-tech-selection.md](./01-tech-selection/01-tech-selection.md) | 草案 |
 | 選定過程 | [01-tech-selection/02-tech-selection-process.md](./01-tech-selection/02-tech-selection-process.md) | 草案 |
+| GUI 比較 | [01-tech-selection/03-gui-library-comparison.md](./01-tech-selection/03-gui-library-comparison.md) | 草案。Issue #11 向け |
 | 画面設計書 | [02-screen-design/01-screen-design.md](./02-screen-design/01-screen-design.md) | 草案 |
 | 画面項目定義 | [02-screen-design/02-screen-items.md](./02-screen-design/02-screen-items.md) | 草案 |
 | 操作とメッセージ | [02-screen-design/03-screen-operations.md](./02-screen-design/03-screen-operations.md) | 草案 |
@@ -34,4 +35,4 @@
 | 設定・ログ IF | [05-external-if/04-external-if-config-log.md](./05-external-if/04-external-if-config-log.md) | 草案 |
 | 要件トレーサ | [06-traceability.md](./06-traceability.md) | 草案 |
 | 未決一覧 | [07-open-items.md](./07-open-items.md) | 草案 |
-| セルフレビュー記録 | [99-reviews/01-self-review.md](./99-reviews/01-self-review.md) | 1回目 |
+| セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目と 2回目 |

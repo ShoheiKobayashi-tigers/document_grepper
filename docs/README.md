@@ -46,6 +46,7 @@ Excel / Word / ソースコードを横断検索する Windows デスクトッ�
 23. [要件定義のセルフレビューループ](./02-log/2026-12-29/013-requirements-self-review.md)
 24. [Issue #10 の採用と工程 0 の承認](./02-log/2026-12-29/014-issue-10-and-process-0-approval.md)
 25. [要件定義の承認と基本設計の開始](./02-log/2026-12-29/015-approve-requirements-start-basic-design.md)
+26. [Issue #11 #12 #13 の確認](./02-log/2026-12-29/016-review-issues-11-12-13.md)
 
 ## ディレクトリ
 

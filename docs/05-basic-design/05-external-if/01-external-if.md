@@ -3,9 +3,11 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | BD-E-001 |
-| 版 | 0.1 |
+| 版 | 0.2 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
+| 更新日 | 2026-12-29 |
+| 前版 | 版 0.1。配布形式の採用を反映した |
 | 入力 | 承認済み要件定義 |
 
 外部との境界は、対象ファイル、CSV、設定、ログ、配布物とする。検索対象データは外部送信しない。
@@ -15,4 +17,4 @@
 | 対象ファイル | 読取専用 | `docs/05-basic-design/05-external-if/02-external-if-file.md` |
 | CSV | 書き出し | `docs/05-basic-design/05-external-if/03-external-if-csv.md` |
 | 設定、ログ、索引 | ローカル読み書き | `docs/05-basic-design/05-external-if/04-external-if-config-log.md` |
-| 配布物 | GitHub Releases から取得 | 技術選定の提案。具体形式は開発者判断待ち |
+| 配布物 | GitHub Releases から取得 | PyInstaller フォルダ形式の ZIP。Issue #13 で採用 |

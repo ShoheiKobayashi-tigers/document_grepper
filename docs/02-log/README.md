@@ -23,3 +23,4 @@
 | 013 | 2026-12-29 | 要件定義のセルフレビューループ | [013-requirements-self-review.md](./2026-12-29/013-requirements-self-review.md) |
 | 014 | 2026-12-29 | Issue #10 の採用と工程 0 の承認 | [014-issue-10-and-process-0-approval.md](./2026-12-29/014-issue-10-and-process-0-approval.md) |
 | 015 | 2026-12-29 | 要件定義の承認と基本設計の開始 | [015-approve-requirements-start-basic-design.md](./2026-12-29/015-approve-requirements-start-basic-design.md) |
+| 016 | 2026-12-29 | Issue #11 #12 #13 の確認 | [016-review-issues-11-12-13.md](./2026-12-29/016-review-issues-11-12-13.md) |
