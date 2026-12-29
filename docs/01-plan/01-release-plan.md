@@ -3,12 +3,13 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | PLAN-002 |
-| 版 | 0.1 |
+| 版 | 0.2 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
 | 更新日 | 2026-12-29 |
+| 前版 | 版 0.1。GitHub からのダウンロード配布を反映した |
 | 親文書 | `docs/00-process/01-overall-plan.md` |
-| 原文 | `docs/02-log/2026-12-29/003-ignore-semiauto-and-single-release.md` |
+| 原文 | `docs/02-log/2026-12-29/003-ignore-semiauto-and-single-release.md`、`docs/02-log/2026-12-29/007-autonomy-commit-github-issues.md` |
 
 本プロジェクトは多段階リリースにしない。リリースは 2027/1/3 の一度とする。
 
@@ -19,7 +20,10 @@
 | リリース日 | 2027/1/3 |
 | 回数 | 1 回 |
 | 成果 | 承認済み要件を満たす Windows デスクトップツール |
+| 配布 | GitHub からダウンロードする。配布物は GitHub Releases に置く |
 | 完了の意味 | 受入基準を満たし、最終承認者の承認があること |
+
+リポジトリは `https://github.com/ShoheiKobayashi-tigers/document_grepper` とする。利用者は Python 等を別途導入せずに使えること、管理者権限不要のユーザー単位インストールを基本とすることは維持する。配布物の具体形式は基本設計で決める。
 
 ## 2. このリリースに含むもの
 

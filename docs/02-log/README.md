@@ -13,3 +13,5 @@
 | 003 | 2026-12-29 | 半自動ルールの無視と単一リリース向け文書構成 | [003-ignore-semiauto-and-single-release.md](./2026-12-29/003-ignore-semiauto-and-single-release.md) |
 | 004 | 2026-12-29 | ディレクトリとファイルのナンバリング | [004-number-docs-dirs-and-files.md](./2026-12-29/004-number-docs-dirs-and-files.md) |
 | 005 | 2026-12-29 | 方針確認後のプッシュ | [005-push-process-docs.md](./2026-12-29/005-push-process-docs.md) |
+| 006 | 2026-12-29 | Cursor 自立開発の手順確認 | [006-confirm-cursor-autonomy.md](./2026-12-29/006-confirm-cursor-autonomy.md) |
+| 007 | 2026-12-29 | 工程内自立、GitHub 配布、開発者作業の Issue 化 | [007-autonomy-commit-github-issues.md](./2026-12-29/007-autonomy-commit-github-issues.md) |
