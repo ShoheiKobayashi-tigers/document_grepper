@@ -20,6 +20,6 @@
 | 再編記録 | [02-reorganization-note.md](./02-reorganization-note.md) | 承認 1.0 |
 | 要件 ID 対応表 | [03-requirement-id-map.md](./03-requirement-id-map.md) | 承認 1.0 |
 | 未決一覧 | [04-open-items.md](./04-open-items.md) | 承認 1.0 |
-| トレーサビリティ | [05-traceability.md](./05-traceability.md) | 承認 1.2。設計書列は詳細設計 |
+| トレーサビリティ | [05-traceability.md](./05-traceability.md) | 草案 1.3。実装モジュール列を更新。要件の承認状態は変えない |
 | ユースケース | [06-use-cases.md](./06-use-cases.md) | 承認 1.0 |
 | セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目から 3回目 |

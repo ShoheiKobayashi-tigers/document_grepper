@@ -32,3 +32,4 @@
 | 003 | 2026-12-30 | Issue #15 の見た目判断確認 | [003-review-issue-15-visual.md](./2026-12-30/003-review-issue-15-visual.md) |
 | 004 | 2026-12-30 | 詳細設計のプルリクエスト作成 | [004-create-detailed-design-pr.md](./2026-12-30/004-create-detailed-design-pr.md) |
 | 005 | 2026-12-30 | 詳細設計の承認記録 | [005-record-detailed-design-approval.md](./2026-12-30/005-record-detailed-design-approval.md) |
+| 006 | 2026-12-30 | 実装の開始 | [006-start-implementation.md](./2026-12-30/006-start-implementation.md) |
