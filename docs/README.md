@@ -54,7 +54,8 @@ Excel / Word / ソースコードを横断検索する Windows デスクトッ�
 30. [基本設計の承認記録](./02-log/2026-12-30/001-record-basic-design-approval.md)
 31. [詳細設計の開始](./02-log/2026-12-30/002-start-detailed-design.md)
 32. [Issue #15 の見た目判断確認](./02-log/2026-12-30/003-review-issue-15-visual.md)
-33. [詳細設計](./06-detailed-design/README.md)
+33. [詳細設計のプルリクエスト作成](./02-log/2026-12-30/004-create-detailed-design-pr.md)
+34. [詳細設計](./06-detailed-design/README.md)
 
 ## ディレクトリ
 
