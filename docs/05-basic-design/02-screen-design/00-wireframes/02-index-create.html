@@ -11,10 +11,15 @@
 </head>
 <body>
   <h1>SCR-002 インデックス作成</h1>
-  <p class="note">第一案。見た目の最終判断は開発者が行う。</p>
-  <div class="box">インデックス名: [          ]</div>
-  <div class="box">対象フォルダ: [追加] 一覧</div>
-  <div class="box">個別除外: フルパス包含 / フォルダ名</div>
+  <p class="note">第一案。見た目の最終判断は開発者が行う。下の値は例示である。</p>
+  <div class="box">インデックス名: [ 案件A ]</div>
+  <div class="box">対象フォルダ: [追加] C:\work\project-a</div>
+  <div class="box">
+    個別除外（1行に1条件。検索キーワードではない）:<br>
+    フルパス包含: \backup\<br>
+    フォルダ名: temp
+  </div>
+  <p class="note">作成時は、設定の共通除外と、この画面の個別除外を使う。一致したパスは解析しない。</p>
   <p class="note">ネットワーク共有は初期リリースの対象外です。検索しません。</p>
   <div class="box">作成実行</div>
 </body>

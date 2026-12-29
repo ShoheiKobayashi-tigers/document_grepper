@@ -35,4 +35,4 @@
 | 設定・ログ IF | [05-external-if/04-external-if-config-log.md](./05-external-if/04-external-if-config-log.md) | 草案 |
 | 要件トレーサ | [06-traceability.md](./06-traceability.md) | 草案 |
 | 未決一覧 | [07-open-items.md](./07-open-items.md) | 草案 |
-| セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目から 6回目 |
+| セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目から 7回目 |

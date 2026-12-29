@@ -49,6 +49,7 @@ Excel / Word / ソースコードを横断検索する Windows デスクトッ�
 26. [Issue #11 #12 #13 の確認](./02-log/2026-12-29/016-review-issues-11-12-13.md)
 27. [Issue #11 の PySide6 採用確認](./02-log/2026-12-29/017-review-issue-11-pyside6.md)
 28. [基本設計のセルフレビューとプルリクエスト](./02-log/2026-12-29/018-basic-design-self-review-and-pr.md)
+29. [プルリクエスト #14 のコメント確認](./02-log/2026-12-29/019-review-pr-14-comments.md)
 
 ## ディレクトリ
 

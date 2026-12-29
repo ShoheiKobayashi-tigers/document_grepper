@@ -26,3 +26,4 @@
 | 016 | 2026-12-29 | Issue #11 #12 #13 の確認 | [016-review-issues-11-12-13.md](./2026-12-29/016-review-issues-11-12-13.md) |
 | 017 | 2026-12-29 | Issue #11 の PySide6 採用確認 | [017-review-issue-11-pyside6.md](./2026-12-29/017-review-issue-11-pyside6.md) |
 | 018 | 2026-12-29 | 基本設計のセルフレビューとプルリクエスト | [018-basic-design-self-review-and-pr.md](./2026-12-29/018-basic-design-self-review-and-pr.md) |
+| 019 | 2026-12-29 | プルリクエスト #14 のコメント確認 | [019-review-pr-14-comments.md](./2026-12-29/019-review-pr-14-comments.md) |
