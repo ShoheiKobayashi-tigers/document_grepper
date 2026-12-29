@@ -3,11 +3,11 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | BD-T-001 |
-| 版 | 0.3 |
+| 版 | 0.4 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
 | 更新日 | 2026-12-29 |
-| 前版 | 版 0.2。Issue #11 の PySide6 採用を反映した |
+| 前版 | 版 0.3。解析ライブラリの扱いを基本設計の採用へ直した |
 | 工程 | 2 基本設計 |
 | 入力 | `docs/04-requirements/01-requirements.md` |
 
@@ -28,9 +28,9 @@
 | --- | --- | --- |
 | GUI | PySide6 | Issue #11。採用。Issue #11 は CLOSED |
 | 索引 | SQLite。抽出済み検索単位の本文を保持し、通常検索は部分文字列一致で判定する | Issue #12。採用。Issue #12 は CLOSED |
-| Excel 解析 | `.xlsx` / `.xlsm` は openpyxl。`.xls` は xlrd。Excel は起動しない | 提案 |
-| Word 解析 | `.docx` は python-docx。`.doc` は Word を起動しない抽出器 | 提案。`.doc` の具体ライブラリは詳細設計で確定候補を絞る |
-| テキスト解析 | UTF-8、UTF-8 BOM、CP932 を判定して行単位で読む | 提案 |
+| Excel 解析 | `.xlsx` / `.xlsm` は openpyxl。`.xls` は xlrd。Excel は起動しない | 基本設計で採用 |
+| Word 解析 | `.docx` は python-docx。`.doc` は Word を起動しない抽出器 | `.docx` は基本設計で採用。`.doc` の具体ライブラリは詳細設計で決める |
+| テキスト解析 | UTF-8、UTF-8 BOM、CP932 を判定して行単位で読む | 基本設計で採用 |
 | 配布 | PyInstaller のフォルダ形式を ZIP にし、GitHub Releases に置く。利用者は展開して実行する | Issue #13。採用。Issue #13 は CLOSED |
 
 ## 3. 索引

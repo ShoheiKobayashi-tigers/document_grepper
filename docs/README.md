@@ -48,6 +48,7 @@ Excel / Word / ソースコードを横断検索する Windows デスクトッ�
 25. [要件定義の承認と基本設計の開始](./02-log/2026-12-29/015-approve-requirements-start-basic-design.md)
 26. [Issue #11 #12 #13 の確認](./02-log/2026-12-29/016-review-issues-11-12-13.md)
 27. [Issue #11 の PySide6 採用確認](./02-log/2026-12-29/017-review-issue-11-pyside6.md)
+28. [基本設計のセルフレビューとプルリクエスト](./02-log/2026-12-29/018-basic-design-self-review-and-pr.md)
 
 ## ディレクトリ
 

@@ -3,9 +3,11 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | BD-S-001 |
-| 版 | 0.1 |
+| 版 | 0.3 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
+| 更新日 | 2026-12-29 |
+| 前版 | 版 0.2。横断検索と除外件数の導線をメインの必須項目へ足した |
 | 入力 | 承認済み要件定義、承認済みユースケース |
 
 画面の第一案である。見た目の最終判断は開発者が行う。GUI ライブラリは PySide6 である。
@@ -39,6 +41,7 @@ flowchart TD
 ## 3. メインで必ず扱うこと
 
 - インデックス作成・選択
+- 横断検索。オンのときは複数インデックスを選べる
 - フォルダ指定への導線
 - キーワード入力
 - 検索方式。通常検索と正規表現検索
@@ -48,6 +51,7 @@ flowchart TD
 - 進捗確認
 - 処理中断
 - エラー・未解析件数
+- 除外件数への導線。管理画面で確認する
 - Excel 検索の単位制約の明示。セル単位であり、セルをまたぐ一致は対象外であること
 
 ## 4. 結果一覧
@@ -67,6 +71,7 @@ flowchart TD
 - CSV 出力: `docs/05-basic-design/02-screen-design/00-wireframes/03-csv.html`
 - インデックス管理: `docs/05-basic-design/02-screen-design/00-wireframes/04-index-manage.html`
 - 設定: `docs/05-basic-design/02-screen-design/00-wireframes/05-settings.html`
+- 主要状態: `docs/05-basic-design/02-screen-design/00-wireframes/06-states.html`
 
 ## 6. 関連
 

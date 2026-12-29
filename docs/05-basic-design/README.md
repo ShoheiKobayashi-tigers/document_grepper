@@ -21,7 +21,7 @@
 | 画面項目定義 | [02-screen-design/02-screen-items.md](./02-screen-design/02-screen-items.md) | 草案 |
 | 操作とメッセージ | [02-screen-design/03-screen-operations.md](./02-screen-design/03-screen-operations.md) | 草案 |
 | CSV 出力設計 | [02-screen-design/04-csv-output.md](./02-screen-design/04-csv-output.md) | 草案 |
-| ワイヤーフレーム | [02-screen-design/00-wireframes/](./02-screen-design/00-wireframes/) | 草案 |
+| ワイヤーフレーム | [02-screen-design/00-wireframes/](./02-screen-design/00-wireframes/) | 草案。主要画面と主要状態 |
 | データ設計書 | [03-data-design/01-data-design.md](./03-data-design/01-data-design.md) | 草案 |
 | 概念データモデル | [03-data-design/02-data-model.md](./03-data-design/02-data-model.md) | 草案 |
 | 論理項目定義 | [03-data-design/03-data-items.md](./03-data-design/03-data-items.md) | 草案 |
@@ -35,4 +35,4 @@
 | 設定・ログ IF | [05-external-if/04-external-if-config-log.md](./05-external-if/04-external-if-config-log.md) | 草案 |
 | 要件トレーサ | [06-traceability.md](./06-traceability.md) | 草案 |
 | 未決一覧 | [07-open-items.md](./07-open-items.md) | 草案 |
-| セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目から 3回目 |
+| セルフレビュー記録 | [99-reviews/](./99-reviews/) | 1回目から 6回目 |
