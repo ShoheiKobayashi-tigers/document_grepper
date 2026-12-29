@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>主要状態 ワイヤーフレーム</title>
+  <style>
+    body { font-family: sans-serif; margin: 16px; }
+    .box { border: 1px solid #333; padding: 8px; margin-bottom: 12px; }
+    .note { font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>主要状態</h1>
+  <p class="note">第一案。見た目の最終判断は開発者が行う。処理中も画面は応答する。</p>
+  <div class="box">
+    <h2>処理中</h2>
+    <p>進捗: 索引作成 40%</p>
+    <p>中断ボタン: 活性</p>
+    <p>検索・更新・CSV: 非活性</p>
+  </div>
+  <div class="box">
+    <h2>中断</h2>
+    <p>処理を中断しました。正常完了ではありません。</p>
+  </div>
+  <div class="box">
+    <h2>更新失敗</h2>
+    <p>更新に失敗しました。直前の正常な索引を残しています。</p>
+  </div>
+  <div class="box">
+    <h2>未解析あり</h2>
+    <p>解析できなかったファイルがあります。未検索として件数を表示します。</p>
+    <p>エラー・未解析件数: 3 / 除外件数は管理画面で確認</p>
+  </div>
+  <div class="box">
+    <h2>正規表現タイムアウト</h2>
+    <p>正規表現検索が時間制限を超えました。正常完了ではありません。</p>
+  </div>
+</body>
+</html>

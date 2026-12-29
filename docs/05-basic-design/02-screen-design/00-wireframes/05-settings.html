@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>SCR-004 設定 ワイヤーフレーム</title>
+  <style>
+    body { font-family: sans-serif; margin: 16px; }
+    .box { border: 1px solid #333; padding: 8px; margin-bottom: 8px; }
+    .note { font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>SCR-004 設定</h1>
+  <p class="note">第一案。見た目の最終判断は開発者が行う。下の値は例示である。</p>
+  <div class="box">
+    共通除外（1行に1条件。全インデックスに使う）:<br>
+    フルパス包含: \.git\<br>
+    フォルダ名: node_modules
+  </div>
+  <div class="box">追加テキスト拡張子（Excel / Word / 独自バイナリは入れない）: .md</div>
+  <p class="note">共通除外を変えたあとの索引反映は、各インデックスの差分更新または全件再構築で行う。</p>
+  <div class="box">保存</div>
+</body>
+</html>

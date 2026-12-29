@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>SCR-001 メイン ワイヤーフレーム</title>
+  <style>
+    body { font-family: sans-serif; margin: 16px; }
+    .row { display: flex; gap: 8px; margin-bottom: 8px; align-items: center; }
+    .box { border: 1px solid #333; padding: 8px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #333; padding: 4px 8px; text-align: left; }
+    .note { font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>SCR-001 メイン</h1>
+  <p class="note">第一案。見た目の最終判断は開発者が行う。</p>
+  <div class="row">
+    <div class="box">インデックス: [選択。横断時は複数]</div>
+    <div class="box">横断検索 [ ]</div>
+    <div class="box">作成</div>
+    <div class="box">管理</div>
+    <div class="box">設定</div>
+  </div>
+  <div class="row">
+    <div class="box">検索方式: ( ) 通常検索 ( ) 正規表現検索</div>
+    <div class="box">大文字小文字を区別する [ ]</div>
+  </div>
+  <div class="box">キーワード（複数行で複数キーワード）</div>
+  <div class="row">
+    <div class="box">検索</div>
+    <div class="box">中断</div>
+    <div class="box">CSV 出力</div>
+    <div class="box">差分更新</div>
+    <div class="box">全件再構築</div>
+  </div>
+  <p class="note">Excel の検索単位はセルです。セルをまたぐ一致は対象外です。</p>
+  <p>進捗: 待機中 / エラー・未解析件数: 0 / 除外件数は管理画面</p>
+  <table>
+    <thead>
+      <tr>
+        <th>種別</th>
+        <th>インデックス</th>
+        <th>ファイル</th>
+        <th>位置</th>
+        <th>一致文字列</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>内容</td>
+        <td>案件A</td>
+        <td>book.xlsx</td>
+        <td>Sheet1!B2</td>
+        <td>CUSTOMER_ID</td>
+      </tr>
+      <tr>
+        <td>ファイル名</td>
+        <td>案件A</td>
+        <td>customer_list.xlsx</td>
+        <td></td>
+        <td>customer</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
