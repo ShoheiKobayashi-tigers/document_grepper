@@ -18,3 +18,4 @@
 | 008 | 2026-12-29 | Issue 回答の確認 | [008-review-updated-issues.md](./2026-12-29/008-review-updated-issues.md) |
 | 009 | 2026-12-29 | Issue 再確認 | [009-review-updated-issues-again.md](./2026-12-29/009-review-updated-issues-again.md) |
 | 010 | 2026-12-29 | Issue #8 の再確認 | [010-review-issue-8-disk.md](./2026-12-29/010-review-issue-8-disk.md) |
+| 011 | 2026-12-29 | Issue #8 のメモリ確認 | [011-review-issue-8-ram.md](./2026-12-29/011-review-issue-8-ram.md) |

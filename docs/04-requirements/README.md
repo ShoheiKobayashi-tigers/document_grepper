@@ -16,10 +16,10 @@
 | 文書 | パス | 状態 |
 | --- | --- | --- |
 | 受け渡し要件（原文） | [00-source/01-handoff-requirements.md](./00-source/01-handoff-requirements.md) | 保存済み。第3章以降。第1章・第2章なし |
-| 要件定義書 | [01-requirements.md](./01-requirements.md) | 草案 0.5 |
+| 要件定義書 | [01-requirements.md](./01-requirements.md) | 草案 0.7 |
 | 再編記録 | [02-reorganization-note.md](./02-reorganization-note.md) | 草案 0.5 |
 | 要件 ID 対応表 | [03-requirement-id-map.md](./03-requirement-id-map.md) | 草案 0.3 |
-| 未決一覧 | [04-open-items.md](./04-open-items.md) | 草案 0.5 |
+| 未決一覧 | [04-open-items.md](./04-open-items.md) | 草案 0.7 |
 | トレーサビリティ | [05-traceability.md](./05-traceability.md) | 草案 0.5 |
 | ユースケース | `06-use-cases.md` | 未作成 |
 | セルフレビュー記録 | `99-reviews/` | 未作成 |
