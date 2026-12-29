@@ -1,0 +1,15 @@
+# AI やり取り記録
+
+このディレクトリには、開発者と AI のやり取りを残す。ユーザーのプロンプトは原文のまま残す。
+
+置き場は日付フォルダとし、ファイル名の先頭に記録の通番を付ける。一覧は時系列である。
+
+## 記録一覧
+
+| 通番 | 日付 | 題名 | ファイル |
+| --- | --- | --- | --- |
+| 001 | 2026-12-29 | Cursor 移行と全体計画書の作成 | [001-migrate-and-overall-plan.md](./2026-12-29/001-migrate-and-overall-plan.md) |
+| 002 | 2026-12-29 | 工程単位のプルリクエストと要件定義書の再編 | [002-pr-unit-and-requirements-rewrite.md](./2026-12-29/002-pr-unit-and-requirements-rewrite.md) |
+| 003 | 2026-12-29 | 半自動ルールの無視と単一リリース向け文書構成 | [003-ignore-semiauto-and-single-release.md](./2026-12-29/003-ignore-semiauto-and-single-release.md) |
+| 004 | 2026-12-29 | ディレクトリとファイルのナンバリング | [004-number-docs-dirs-and-files.md](./2026-12-29/004-number-docs-dirs-and-files.md) |
+| 005 | 2026-12-29 | 方針確認後のプッシュ | [005-push-process-docs.md](./2026-12-29/005-push-process-docs.md) |

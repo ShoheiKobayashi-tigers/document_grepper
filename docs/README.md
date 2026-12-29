@@ -1,0 +1,49 @@
+# document_grepper 開発文書
+
+Excel / Word / ソースコードを横断検索する Windows デスクトップツールの開発記録である。開発方式はウォーターフォールとする。探三郎の上位互換を想定する。リリースは 2027/1/3 の一度とする。
+
+## 現在地
+
+- 工程: 0 移行・全体計画
+- 状態: 全体計画書は草案 0.4。承認待ち
+- リリース: 2027/1/3。多段階リリースにはしない
+- 要件定義: 製品定義の再編草案あり。開発成果物の章は Cursor 向けに更新済み。未承認
+- プルリクエスト単位: 工程ごと。成果物単位では切らない
+- 半自動開発ルール: 適用しない
+- 文書配置: ディレクトリとファイルに通番を付ける
+- 次工程: 全体計画の承認後、要件定義の残成果物を揃えて承認する
+- 入力: 受け渡し要件（第3章以降）。第1章・第2章、旧 ID 定義は未入手
+
+## 読む順
+
+1. [全体計画書](./00-process/01-overall-plan.md)
+2. [リリース計画](./01-plan/01-release-plan.md)
+3. [文書化方針](./00-process/02-documentation-policy.md)
+4. [Cursor 開発ルール](./00-process/03-cursor-development-rules.md)
+5. [要件定義書](./04-requirements/01-requirements.md)
+6. [要件の再編記録](./04-requirements/02-reorganization-note.md)
+7. [受け渡し要件（原文）](./04-requirements/00-source/01-handoff-requirements.md)
+8. [要件ディレクトリ](./04-requirements/README.md)
+9. [決定ログ](./03-decisions/01-decision-log.md)
+10. [AI やり取り記録](./02-log/README.md)
+11. [移行依頼の原文](./02-log/2026-12-29/001-migrate-and-overall-plan.md)
+12. [工程単位 PR と要件再編の原文](./02-log/2026-12-29/002-pr-unit-and-requirements-rewrite.md)
+13. [半自動ルール無視と単一リリースの原文](./02-log/2026-12-29/003-ignore-semiauto-and-single-release.md)
+14. [ディレクトリとファイルのナンバリング](./02-log/2026-12-29/004-number-docs-dirs-and-files.md)
+15. [方針確認後のプッシュ](./02-log/2026-12-29/005-push-process-docs.md)
+
+## ディレクトリ
+
+| パス | 内容 |
+| --- | --- |
+| `00-process/` | 全体計画、文書の残し方、Cursor 開発ルール |
+| `01-plan/` | 2027/1/3 の単一リリース計画 |
+| `02-log/` | AI とのやり取り、プロンプト原文 |
+| `03-decisions/` | 決定ログ |
+| `04-requirements/` | 要件定義。原文は `00-source/`。レビュー記録は `99-reviews/` |
+| `05-basic-design/` | 基本設計。承認後に作成する |
+| `06-detailed-design/` | 詳細設計。承認後に作成する |
+| `07-implementation/` | 実装メモ。承認後に作成する |
+| `08-test/` | テスト。承認後に作成する |
+| `09-windows/` | Windows 実機確認。承認後に作成する |
+| `10-release/` | 配布と受入。承認後に作成する |

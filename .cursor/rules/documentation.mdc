@@ -1,0 +1,16 @@
+---
+description: document_grepper の文書形式、置き場、版と状態
+alwaysApply: true
+---
+
+# 文書化
+
+- 開発文書は Markdown（`.md`）で書く。方針の正は `docs/00-process/02-documentation-policy.md`。
+- ディレクトリとファイルには通番を付ける。例: `docs/00-process/01-overall-plan.md`、`docs/04-requirements/01-requirements.md`。
+- 一覧用の `README.md` だけは番号を付けない。
+- 各文書の冒頭に、文書 ID、版、状態、作成日を置く。状態は 草案 / レビュー中 / 承認 / 廃止。
+- 識別子の直後に論理名を括弧書きで添える。例: `FR-IDX-001（名前付きインデックス作成）`。
+- AI ログは `docs/02-log/YYYY-MM-DD/NNN-<短い題名>.md` に置き、ユーザープロンプトは原文のまま残す。
+- レビュー記録は当該工程の `99-reviews/` に置く。工程の直下へ混ぜない。
+- 未入手の資料は未決として残す。内容を推測で埋めない。
+- 実行していないテストや Windows 実機確認を、実施済みと書かない。
