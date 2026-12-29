@@ -20,3 +20,4 @@
 | 010 | 2026-12-29 | Issue #8 の再確認 | [010-review-issue-8-disk.md](./2026-12-29/010-review-issue-8-disk.md) |
 | 011 | 2026-12-29 | Issue #8 のメモリ確認 | [011-review-issue-8-ram.md](./2026-12-29/011-review-issue-8-ram.md) |
 | 012 | 2026-12-29 | Issue #8 のクローズと Issue #9 の確認 | [012-review-issue-8-close-and-9.md](./2026-12-29/012-review-issue-8-close-and-9.md) |
+| 013 | 2026-12-29 | 要件定義のセルフレビューループ | [013-requirements-self-review.md](./2026-12-29/013-requirements-self-review.md) |
